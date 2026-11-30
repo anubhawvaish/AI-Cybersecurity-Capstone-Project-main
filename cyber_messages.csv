@@ -1,0 +1,301 @@
+message_id,message_text,threat_category,label,email,ip_address,account_id,detected_category,matched_keywords,keyword_score
+MSG054_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG042_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG003_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG010_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG009_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG002_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG047_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG035_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG006_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG026_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG013_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG058_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG069_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG046_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG033_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG072_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG065_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG062_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG074_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG016_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG004_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG039_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG025_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG026_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG030_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG043_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG057_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG071_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG008_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG014_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG018_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG015_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG034_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG025_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG066_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG045_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG008_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG016_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG047_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG074_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG019_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG002_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG062_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG061_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG003_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG064_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG010_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG005_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG037_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG007_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG031_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG070_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG015_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG001_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG073_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG054_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG023_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG018_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG043_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG026_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG008_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG060_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG007_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG036_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG024_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG031_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG023_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG032_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG057_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG037_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG034_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG052_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG006_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG044_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG055_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG058_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG008_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG010_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG067_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG064_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG014_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG005_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG020_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG050_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG005_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG040_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG044_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG073_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG016_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG011_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG045_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG027_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG069_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG075_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG038_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG017_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG030_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG073_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG050_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG068_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG004_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG070_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG032_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG034_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG041_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG001_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG066_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG019_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG032_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG022_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG058_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG038_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG012_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG024_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG021_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG042_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG072_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG068_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG048_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG057_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG056_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG023_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG035_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG018_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG065_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG029_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG039_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG051_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG046_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG059_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG063_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG038_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG019_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG043_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG053_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG047_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG006_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG027_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG029_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG003_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG041_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG069_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG028_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG046_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG061_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG036_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG053_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG075_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG030_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG009_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG045_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG033_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG074_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG009_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG056_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG022_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG073_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG066_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG049_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG011_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG064_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG010_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG013_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG036_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG029_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG068_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG060_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG030_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG021_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG052_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG021_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG059_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG023_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG042_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG015_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG020_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG062_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG027_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG069_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG067_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG051_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG001_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG044_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG048_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG026_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG035_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG031_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG022_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG024_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG037_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG062_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG001_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG012_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG053_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG018_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG012_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG072_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG043_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG028_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG070_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG005_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG048_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG033_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG055_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG013_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG060_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG061_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG064_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG063_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG061_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG054_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG066_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG009_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG071_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG040_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG065_SAF,Please review the attached project report.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG045_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG055_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG007_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG041_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG049_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG051_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG067_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG004_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG024_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG037_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG036_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG007_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG058_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG063_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG040_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG016_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG067_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG034_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG050_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG015_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG048_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG020_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG039_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG003_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG049_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG052_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG012_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG044_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG068_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG071_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG041_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG071_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG027_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG004_SAF,Your subscription renewal is confirmed.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG031_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG054_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG059_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG002_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG057_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG029_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG050_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG006_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG056_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG035_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG017_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG053_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG017_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG014_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG014_PHI,Congratulations! Claim your free prize now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,claim your free prize,1
+MSG017_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG070_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG060_PHI,Your account is blocked. Click here to restore access.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, blocked, click here",3
+MSG063_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG019_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG055_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG051_SAF,Your monthly bank statement is ready.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG025_MAL,Download this unverified software update.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unverified software",2
+MSG040_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG074_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG038_MAL,Install this suspicious application immediately.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,suspicious application,1
+MSG020_MAL,Open the attached executable file.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,executable,1
+MSG059_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG049_SAF,Your order has been successfully delivered.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG011_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG028_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG022_SAF,Your password was changed successfully.,Safe,0,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG011_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG052_RAN,Your files have been encrypted. Pay the ransom.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, ransom",2
+MSG042_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG033_RAN,Files locked. Pay to restore your access.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"files locked, restore your access",2
+MSG075_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG056_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG002_MAL,Download this unknown software attachment.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,"download, unknown software",2
+MSG025_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
+MSG013_PHI,Click this link to confirm your banking details.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,bank,1
+MSG065_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG047_PHI,Urgent! Verify your bank account immediately.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"urgent, verify, account, bank",4
+MSG075_RAN,Your system data is encrypted. Payment required.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,"encrypted, payment required",2
+MSG021_SAF,Your meeting is scheduled for tomorrow.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG039_MAL,Run this unknown program on your computer.,Malware,1,***@example.com,192.0.2.***,ACC****,Malware,unknown program,1
+MSG072_SAF,Your college timetable has been updated.,Safe,0,***@example.com,192.0.2.***,ACC****,Safe,,0
+MSG032_PHI,Update your password immediately to avoid suspension.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,password,1
+MSG046_RAN,Your documents are locked. Pay to recover them.,Ransomware,1,***@example.com,192.0.2.***,ACC****,Ransomware,pay to recover,1
+MSG028_PHI,Your account verification is pending. Login now.,Phishing,1,***@example.com,192.0.2.***,ACC****,Phishing,"account, login now",2
